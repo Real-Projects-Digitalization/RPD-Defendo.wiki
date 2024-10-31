@@ -1,2 +1,2 @@
-# - [[Home]]
-## - [[Team canvas]]
+* [[Home]]
+* [[Team canvas]]
