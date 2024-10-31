@@ -1,0 +1,1 @@
+![5 x Whys](https://github.com/Real-Projects-Digitalization/RPD-Defendo/blob/main/5xWhy.jpg)
