@@ -4,4 +4,6 @@ Welcome to the RPD-Defendo wiki!
 
 - [[Team canvas]]
 
+- [[Explore the different fields]]
+
 - [[Interview]]
