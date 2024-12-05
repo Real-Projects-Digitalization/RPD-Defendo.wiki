@@ -15,5 +15,5 @@
 > > > * [[Interview]]
 > > >  > * [[Interview 1]]
 
-> > * Business Model
-> > > * [[Canvas Business Model]]
+* Business Model
+>  * [[Canvas Business Model]]
