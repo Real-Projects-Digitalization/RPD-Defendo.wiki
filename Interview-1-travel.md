@@ -1,4 +1,4 @@
-Interview 1:
+Interview:
 --------------
 
 (Female, 40 years:)
@@ -12,6 +12,7 @@ If there were be no limits I would have an device that limits aggression
 
 I felt really unsafe walking at night in a dark street without a phone
 
-
+Notes:
+-------
 ![image](https://github.com/user-attachments/assets/c32bfa5b-d7ca-446a-9545-65cff3c88496)
 
