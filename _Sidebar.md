@@ -22,6 +22,8 @@
 > > > * [[5 x Whys]]
 > > > * [[Interview]]
 > > >  > * [[Interview 1]]
+> > > * [[Idea fridge]]
+
 
 * Business Model
 >  * [[Canvas Business Model]]
