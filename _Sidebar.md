@@ -14,3 +14,4 @@
 > > >  > * [[Interview 1]]
 
 > > * Business Model
+> > > * [[Canvas Business Model]]
