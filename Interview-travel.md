@@ -66,6 +66,8 @@ Would i m be able to come back to further questions or for the testing?
  
 
 Thank you so much for taking the time to speak with us today and share your valuable insights. Your input has been incredibly helpful and it will play an important role in shaping the direction of our project. We appreciate your time you’ve given us.
+![image](https://github.com/user-attachments/assets/70f8ae40-4ab6-46b7-9371-ae255a17b24a)
+
 
 ![Captura de pantalla 2024-12-05 120603](https://github.com/user-attachments/assets/eba5da9b-0069-47f2-b299-a38cfda5a139)
 
