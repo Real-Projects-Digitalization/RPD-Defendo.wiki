@@ -14,6 +14,9 @@
 > > > * [[HMW travel]]
 > > > * [[Ideation of the app]]
 
+> > * Change idea
+> > > * [[Why we changed it?]]
+> > > * [[Matrix]]
 
 > > * ID card
 > > > * [[5 x Whys]]
