@@ -1,4 +1,5 @@
-Here is the second interview we did:
+Interview
+----------
 
 **1. What does "security" mean to you in the context of your daily life/work/lifestyle?**
 Thomas (28 Jahre): Security means knowing that my personal data is safe and that I have a stable financial future. It also means having reliable technology at my workplace.
@@ -49,3 +50,7 @@ Florian (23 Jahre): The last time I thought about security was when I updated my
 Thomas (28 Jahre):  I hope for more user-friendly security measures in technology that don’t compromise efficiency.
 Christine (54 Jahre): Community vigilance and good communication can enhance our sense of security.
 Florian (23 Jahre): As technology evolves, consistent education on digital security practices is essential for everyone.
+
+Notes:
+------
+![image](https://github.com/user-attachments/assets/79f9290a-cf9d-4231-aa31-a5b9d3043543)
