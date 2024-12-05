@@ -12,6 +12,7 @@
 > > >  > * [[Interview 4 travel]]
 > > > * [[Idea fridge travel]]
 > > > * [[HMW travel]]
+> > > * [[Ideation of the app]]
 
 
 > > * ID card
