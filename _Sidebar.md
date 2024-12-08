@@ -37,3 +37,5 @@
 > > * [[TAM, SAM and SOM]]
 > > * [[Canvas Business Model]]
 > > * [[Storytelling]]
+
+* [[Mid presentation]]
