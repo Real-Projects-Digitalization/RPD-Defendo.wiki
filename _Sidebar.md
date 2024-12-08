@@ -33,5 +33,6 @@
 > > * [[HMW]]
 > > * [[Crazy 8]]
 > > * [[Matrix ideas]]
+> > * [[6 thinking hats]]
 > > * Business Model
 > > > * [[Canvas Business Model]]
