@@ -27,7 +27,5 @@
 > > * [[Idea fridge]]
 > > * [[Ideas about safety from users]]
 > > * [[HMW]]
-
-
 > > * Business Model
 > > > * [[Canvas Business Model]]
