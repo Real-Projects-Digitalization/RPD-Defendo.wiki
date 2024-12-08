@@ -19,7 +19,7 @@
 > > > * [[Matrix]]
 
 > > * ID card
-> > * [[Information mails]]
+> > * [[Information]]
 > > > * [[5 x Whys]]
 > > > * [[Interview]]
 > > >  > * [[Interview 1]]
