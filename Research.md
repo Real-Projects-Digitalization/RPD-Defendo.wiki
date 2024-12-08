@@ -67,3 +67,16 @@ Case Studies and Community Engagement: Institutions like those in the UniSAFE st
 
 * Victim Support Systems: Establishing 24/7 hotlines and counseling services dedicated to incidents occurring in high-risk spaces like bathrooms.
 
+
+
+**Links:**
+https://unisafe-gbv.eu/wp-content/uploads/2022/11/UniSAFE-survey_prevalence-results_2022.pdf
+
+https://www.tees.ac.uk/sections/about/public_information/safezone.cfm
+
+https://www.tees.ac.uk/sections/stud/domestic_abuse.cfm
+
+https://www.hna.de/kassel/vorwuerfe-uni-kassel-sexualisierter-haeusliche-gewalt-frauen-93380723.html
+
+https://www.antidiskriminierungsstelle.de/SharedDocs/forschungsprojekte/DE/Studie_sex_Belaestig_im_Hochschulkontext.html
+
