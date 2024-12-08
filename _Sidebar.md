@@ -22,7 +22,7 @@
 > > * [[Information]]
 > > * [[Research]]
 > > > * [[5 x Whys]]
-> > > * [[Interview]]
+> > > * Interviews
 > > >  > * [[Interview 1]]
 > > > * [[Idea fridge]]
 > > > * [[Ideas about safety from users]]
