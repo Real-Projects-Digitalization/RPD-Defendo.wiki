@@ -24,8 +24,8 @@
 > > * [[Reddit thread]]
 > > * [[5 x Whys]]
 > > * [[Interviews]]
-> > > * [[Interview to studets]]
-> > > * [[Interview to 
+> > > * [[Interview to students]]
+> > > * [[Interview to Mrs Heiß (librarian)]]
 > > * [[Idea fridge]]
 > > * [[Ideas about safety from users]]
 > > * [[HMW]]
