@@ -31,5 +31,6 @@
 > > * [[Idea fridge]]
 > > * [[Ideas about safety from users]]
 > > * [[HMW]]
+> > * [[Crazy 8]]
 > > * Business Model
 > > > * [[Canvas Business Model]]
