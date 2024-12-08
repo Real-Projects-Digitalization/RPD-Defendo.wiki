@@ -20,6 +20,7 @@
 
 > > * ID card
 > > * [[Information]]
+> > * [[Research]]
 > > > * [[5 x Whys]]
 > > > * [[Interview]]
 > > >  > * [[Interview 1]]
