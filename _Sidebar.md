@@ -20,7 +20,8 @@
 
 > * ID card
 > > * [[Information]]
-> >* [[Research]]
+> > * [[Research]]
+> > * [[Reddit thread]]
 > > * [[5 x Whys]]
 > > * [[Interviews]]
 > > > * [[Interview to studets]]
