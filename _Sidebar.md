@@ -32,5 +32,6 @@
 > > * [[Ideas about safety from users]]
 > > * [[HMW]]
 > > * [[Crazy 8]]
+> > * [[Matrix ideas]]
 > > * Business Model
 > > > * [[Canvas Business Model]]
