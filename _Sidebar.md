@@ -36,3 +36,4 @@
 > > * [[6 thinking hats]]
 > > * [[TAM, SAM and SOM]]
 > > * [[Canvas Business Model]]
+> > * [[Storytelling]]
