@@ -2,35 +2,32 @@
 
 # 1. START
 * [[Team ]]
-* [[Explore the different fields]]
-* [[Summary of primary and secondary research data collected]]
+
 
 # 2. DISCOVER AND EXPLORE
+* [[Explore the different fields]]
+* [[Summary of primary and secondary research data collected]]
+* [[What means security? Differences between male and female]]
 
-[[Travel app]]
-> * [[5 x Whys travel]]
+### 1st option: Travel App
 > * [[Interview travel]]
 > > * [[Interview 1 travel]]
 > > * [[Interview 2 travel]]
 > > * [[Interview 3 travel]]
 > > * [[Interview 4 travel]]
+> * [[5 x Whys travel]]
 > * [[Idea fridge travel]]
 > * [[HMW travel]]
 > * [[Ideation of the app]]
 
-> * Change idea
+### > * Change idea
 > > * [[Why we changed it?]]
 > > * [[Matrix]]
-> > * [[What means security? Differences between male and female]]
 
-# 3. TRANSFORM
-
-# 4. CREATE
-
-# 5. IMPLEMENT
+### > * ID card
 
 
-> * ID card
+
 > > * [[Information]]
 > > * [[Research]]
 > > * [[Reddit thread]]
@@ -50,3 +47,10 @@
 > > * [[Storytelling]]
 
 * [[Mid presentation]]
+
+# 3. TRANSFORM
+
+# 4. CREATE
+
+# 5. IMPLEMENT
+
