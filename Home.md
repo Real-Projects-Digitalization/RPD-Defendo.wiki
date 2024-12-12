@@ -1,5 +1,12 @@
 Welcome to the RPD-Defendo wiki!
 
+
+
+![IMG_8663](https://github.com/user-attachments/assets/23ba5173-d8c2-4fab-85b7-2eb3ca62fd77)
+
+
+
+
 * [[Team canvas]]
 * [[Explore the different fields]]
 * [[Summary of primary and secondary research data collected]]
