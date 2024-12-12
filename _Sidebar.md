@@ -8,15 +8,15 @@
 # 2. DISCOVER AND EXPLORE
 
 [[Travel app]]
-> > * [[5 x Whys travel]]
-> > * [[Interview travel]]
-> > > * [[Interview 1 travel]]
-> > > * [[Interview 2 travel]]
-> > > * [[Interview 3 travel]]
-> > > * [[Interview 4 travel]]
-> > * [[Idea fridge travel]]
-> > * [[HMW travel]]
-> > * [[Ideation of the app]]
+> * [[5 x Whys travel]]
+> * [[Interview travel]]
+> > * [[Interview 1 travel]]
+> > * [[Interview 2 travel]]
+> > * [[Interview 3 travel]]
+> > * [[Interview 4 travel]]
+> * [[Idea fridge travel]]
+> * [[HMW travel]]
+> * [[Ideation of the app]]
 
 > * Change idea
 > > * [[Why we changed it?]]
