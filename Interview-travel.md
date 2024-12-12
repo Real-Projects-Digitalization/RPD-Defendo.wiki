@@ -1,23 +1,17 @@
-INTERVIEW
-----------
-
+# INTERVIEW
 Phases:
 
- 
-1. Introduction/Background Information
+1. Introduction/background information
 
-Team and Project Introduction
 Hi, we are a team currently exploring the theme of *security* for our upcoming real project. While we haven’t yet settled on a specific product idea, our focus is on understanding the broader concepts, challenges, and opportunities within the realm of security. 
 
-Interview Structure and Goals
 This interview is designed to help us gain a better understanding of security. We'll be asking questions related to your experiences and views on security. The goal is to gather qualitative insights that will guide us in defining our project scope and refining our approach to tackling security-related problems.
 
-Interviewee Introduction
 Before we get started, could you please introduce yourself? We'd love to hear your name, your professional background, and any specific connections you may have to the theme of security, whether personal or professional if you have.
 
 
 
- 2. General Understanding of Security
+ 2. General understanding of security
 
  • What does “security” mean to you in the context of your daily life/work/lifestyle?
 
@@ -26,7 +20,7 @@ Before we get started, could you please introduce yourself? We'd love to hear yo
  • Are there specific situations or moments when you feel unsafe?
 
 
- 3. Current Security Challenges
+ 3. Current security challenges
 
  • What security concerns do you face in your daily life or professional context?
 
