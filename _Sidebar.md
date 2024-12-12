@@ -1,9 +1,13 @@
-* [[Home]]
+[[Home]]
+
+# 1. START
 * [[Team ]]
 * [[Explore the different fields]]
 * [[Summary of primary and secondary research data collected]]
 
-> * Travel app
+# 2. DISCOVER AND EXPLORE
+
+[[Travel app]]
 > > * [[5 x Whys travel]]
 > > * [[Interview travel]]
 > > > * [[Interview 1 travel]]
@@ -18,6 +22,13 @@
 > > * [[Why we changed it?]]
 > > * [[Matrix]]
 > > * [[What means security? Differences between male and female]]
+
+# 3. TRANSFORM
+
+# 4. CREATE
+
+# 5. IMPLEMENT
+
 
 > * ID card
 > > * [[Information]]
