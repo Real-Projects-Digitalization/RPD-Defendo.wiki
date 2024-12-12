@@ -29,7 +29,7 @@ Before we get started, could you please introduce yourself? We'd love to hear yo
  • What measures do you currently take to feel or stay secure?
 
 
- 4. Wants and Needs in Security
+ 4. Wants and needs in security
 
  • Are there any security products or solutions you currently use? What works well, and what doesn’t?
 
@@ -38,7 +38,7 @@ Before we get started, could you please introduce yourself? We'd love to hear yo
  • Imagine there are no limits—what would your ideal security solution look like?
 
 
- 5. Deep Exploration
+ 5. Deep exploration
 
  • Why are these specific aspects of security particularly important to you?
 
@@ -47,10 +47,9 @@ Before we get started, could you please introduce yourself? We'd love to hear yo
  • How do you see the future of security technologies? What would you like to see developed?
 
 
- 6. Conclusion and Wrap-up
+ 6. Conclusion and wrap-up
 
  • Is there anything else you would like to add regarding security or your needs? or is there something that is important and relevant to you but I haven’t ask yet?
-
 
  • In your opinion, what would be a “game changer” in the security space that you would like to see?
 
