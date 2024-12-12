@@ -8,4 +8,5 @@ This wiki contains all the information gathered along journey. From the first pr
 
 NAVIGATION
 ----------------
-To navigate
+Navigation
+To navigate to the different sections, please refer to the side bar on the right hand side. Here you can access all of the content. For deeper insights into our ideation and creation process, you can also click on the Pages button, where a dropdown menu will show even the more specific unorganized content
