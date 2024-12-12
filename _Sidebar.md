@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Team canvas]]
+* [[Team ]]
 * [[Explore the different fields]]
 * [[Summary of primary and secondary research data collected]]
 
