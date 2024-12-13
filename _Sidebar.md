@@ -65,5 +65,6 @@
 
 # PRESENTATIONS AND FEEDBACK
 * [[Mid presentation]]
-> *[[Feedback]]
+> * [[Feedback]]
+> * [[Solutions based on Feedback]]
 * [[Final presentation]]
