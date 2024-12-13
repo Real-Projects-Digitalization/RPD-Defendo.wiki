@@ -10,33 +10,30 @@
 * [[What means security? Differences between male and female]]
 
 ### 1st option: Travel App
-> * [[Interview travel]]
-> > * [[Interview 1 travel]]
-> > * [[Interview 2 travel]]
-> > * [[Interview 3 travel]]
-> > * [[Interview 4 travel]]
-> * [[5 x Whys travel]]
-> * [[Idea fridge travel]]
-> * [[HMW travel]]
-> * [[Ideation of the app]]
+* [[Interview travel]]
+> * [[Interview 1 travel]]
+> * [[Interview 2 travel]]
+> * [[Interview 3 travel]]
+> * [[Interview 4 travel]]
+* [[5 x Whys travel]]
+* [[Idea fridge travel]]
+* [[HMW travel]]
+* [[Ideation of the app]]
 
-### > * Change idea
-> > * [[Why we changed it?]]
-> > * [[Matrix]]
+### Change of idea
+* [[Why we changed it?]]
+* [[Matrix]]
 
-### > * ID card
-
-
-
-> > * [[Information]]
-> > * [[Research]]
-> > * [[Reddit thread]]
-> > * [[5 x Whys]]
-> > * [[Interviews]]
-> > > * [[Interview to students]]
-> > > * [[Interview to a library staff]]
-> > > * [[Interview to Mrs Heiß (librarian)]]
-> > * [[Idea fridge]]
+### ID card
+* [[Information]]
+* [[Research]]
+* [[Reddit thread]]
+* [[5 x Whys]]
+* [[Interviews]]
+> * [[Interview to students]]
+> * [[Interview to a library staff]]
+> * [[Interview to Mrs Heiß (librarian)]]
+* [[Idea fridge]]
 > > * [[Ideas about safety from users]]
 > > * [[HMW]]
 > > * [[Crazy 8]]
