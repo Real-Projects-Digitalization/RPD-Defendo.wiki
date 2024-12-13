@@ -56,7 +56,7 @@
 * [[TAM, SAM and SOM]]
 * [[Canvas Business Model]]
 * [[Prototyping]]
-> *[[Feedback and opinions]]
+> * [[Feedback and opinions]]
 
 # 5. IMPLEMENT ![image](https://github.com/user-attachments/assets/de4cac32-6fc2-4490-80a1-509b082116b3)
 
