@@ -11,7 +11,7 @@
 * [[Summary of primary and secondary research data collected]]
 * [[What means security? Differences between male and female]]
 
-### 1st option: Travel App
+### First idea: Travel App
 * [[Interview travel]]
 > * [[Interview 1 travel]]
 > * [[Interview 2 travel]]
