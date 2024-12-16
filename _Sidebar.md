@@ -70,3 +70,6 @@ sprint 2 page where you collected feedback and improved your prototype
 > * [[Feedback]]
 > * [[Solutions based on Feedback]]
 * [[Final presentation]]
+
+# MORE DOCUMENTATION
+*[[Miro]]
