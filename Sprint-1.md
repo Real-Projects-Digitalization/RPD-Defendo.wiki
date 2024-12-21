@@ -1,94 +1,48 @@
-# Sprint 1: Initial Development Phase
+# Sprint 1: Initial Prototype Development
 
-## Research & Discovery Phase
+## Initial Problem Space & Research
+Based on university interviews and research, we identified:
+- Physical ID cards create security risks (2 cards lost weekly)
+- Manual processes cause administrative burden
+- Security incidents in public spaces (e.g., library)
+- Limited functionality of current systems
 
-### System Stakeholder Analysis
-1. **Core Stakeholders**
-   - Students (primary users)
-   - University Administration
-   - Security Personnel
-   - Library Staff
-   - IT Department
+## First Prototype Development
+Our initial prototype focused on:
 
-2. **External Stakeholders**
-   - Hardware Providers
-   - Security System Manufacturers
-   - Payment Solution Providers
-   - Data Protection Officers
+### Core Features
+1. **Digital ID Implementation**
+   - Basic digital ID display
+   - University credentials login
+   - Simple user interface
+   - Access permissions structure
 
-### Initial Problem Space
-Based on interviews and research:
-- 2 ID cards lost per week
-- Security incidents in library
-- Unauthorized access issues
-- Payment system vulnerabilities
-- Administrative inefficiencies
+### Technical Foundation
+- Basic authentication system
+- Simple database structure
+- Initial hardware integration specs
+- Basic security protocols
 
-## Development Focus
+### User Flow
+1. Login with university credentials
+2. View digital ID
+3. Basic access functionality
+4. Simple settings management
 
-### Key Areas Identified
-1. **Access Control**
-   - Building entry
-   - Bathroom access
-   - Library facilities
-   - Study rooms
+## Initial Testing & Feedback
+We tested with a small group of students and staff:
 
-2. **Payment Integration**
-   - Mensa payments
-   - Printing services
-   - Vending machines
-   - Library fees
+### Positive Feedback
+- Digital concept well received
+- Interest in payment integration
+- Appreciation of modern approach
+- Security potential recognized
 
-3. **Security Features**
-   - Biometric authentication
-   - Encrypted data transmission
-   - Real-time monitoring
-   - Emergency protocols
+### Concerns Raised
+- Privacy considerations
 
-## First Prototype Elements
-
-### Core Features Implementation
-1. **Basic Access Control**
-   - Digital ID display
-   - QR code generation
-   - NFC capability
-   - Access permissions
-
-2. **User Interface**
-   - Simple login over SSO
-   - ID visualization
-   - Basic settings
-
-3. **Backend Systems**
-   - Use of existing APIs provided from Hochschule
-   - Use of existing APIs provided from HM App 
-
-## Initial Feedback Collection
-
-### User Testing Results
-- Need for offline functionality
-- Concerns about smartphone battery
-- Questions about privacy
-- Request for payment integration
-
-### Technical Challenges
-- Integration with existing systems
-- Hardware compatibility
-- Data security requirements
-
-## Lessons Learned
-1. **User Needs**
-   - Convenience is primary driver
-   - Security must be unobtrusive
-   - Simple interface preferred
-   - Quick access essential
-
-2. **Technical Requirements**
-   - Multiple hardware integrations
-   - Backup systems required
-   - Real-time data processing
-
-3. **Next Steps**
-   - Add payment functionality
-   - Improve user interface
-   - Address feedback concerns
+## Key Learnings
+- Need to focus on convenience features
+- Security must be balanced with usability
+- Hardware integration is crucial
+- Must consider edge cases
