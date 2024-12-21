@@ -56,8 +56,8 @@
 * [[TAM, SAM and SOM]]
 * [[Canvas Business Model]]
 * [[Prototyping]]
-sprint 1 page to show how you started developing your prototype
-sprint 2 page where you collected feedback and improved your prototype
+* [[Sprint 1]]
+* [[sprint 2]] 
 > * [[Feedback and opinions]]
 
 # 5. IMPLEMENT ![image](https://github.com/user-attachments/assets/de4cac32-6fc2-4490-80a1-509b082116b3)
