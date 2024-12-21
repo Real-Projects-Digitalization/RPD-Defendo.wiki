@@ -54,7 +54,7 @@
 * [[6 thinking hats]]
 * [[Storytelling]]
 * [[TAM, SAM and SOM]]
-* [[Canvas Business Model]]
+* [[Business ModelC anvas]]
 * [[Prototyping]]
 * [[Sprint 1]]
 * [[sprint 2]] 
