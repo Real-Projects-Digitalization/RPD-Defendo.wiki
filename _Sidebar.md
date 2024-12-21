@@ -57,7 +57,7 @@
 * [[Business Model Canvas]]
 * [[Prototyping]]
 * [[Sprint 1]]
-* [[sprint 2]] 
+* [[Sprint 2]] 
 > * [[Feedback and opinions]]
 
 # 5. IMPLEMENT ![image](https://github.com/user-attachments/assets/de4cac32-6fc2-4490-80a1-509b082116b3)
