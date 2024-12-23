@@ -1,35 +1,35 @@
-# Sprint 2: Feedback Implementation & Improvements
+# Sprint 2: Feedback implementation and improvements
 
-## Collected Feedback
+## Collected feedback
 Key feedback from stakeholders and initial testing:
 
-### University Stakeholders
-1. **Small Universities' Perspective**
+### University stakeholders
+1. **Small universities' perspective**
    - Need for cost-effective solutions
    - Simpler implementation requirements
    - Concerns about technical support
 
-2. **Administrative Feedback**
+2. **Administrative feedback**
    - Bureaucratic challenges identified
    - Need for clear implementation process
    - Data protection concerns
    - Integration with existing systems
 
-### User Feedback
+### User feedback
 - Low adoption rate of current university apps (40:1)
 - Concerns about mass access scenarios
 - Need for physical backup systems
 - Security vs convenience balance
 
-## Implemented Improvements
+## Implemented improvements
 
-### 1. Convenience Enhancements
+### 1. Convenience enhancements
 - Streamlined login process
 - Quick access features
 - Integrated payment systems
 - Intuitive user interface
 
-### 2. Edge Case Solutions
+### 2. Edge case solutions
 - Mass access management system
    * Smart queuing
    * Multiple entry points
@@ -38,18 +38,18 @@ Key feedback from stakeholders and initial testing:
 - Battery-low protocols
 - Emergency access procedures
 
-### 3. Security Upgrades
+### 3. Security upgrades
 - Enhanced encryption
 - SSO Login
 
-## Technical Implementation
+## Technical implementation
 1. **Hardware Integration**
    - Partnership with German providers
    - Standardized protocols
 
-## Final Prototype Features
+## Final prototype features
 
-### Core Functionality
+### Core functionality
 - Digital ID display and management
 - Access control systems
 - Payment integration
