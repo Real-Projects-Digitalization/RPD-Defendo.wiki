@@ -63,10 +63,7 @@
 
 # 5. IMPLEMENT ![image](https://github.com/user-attachments/assets/de4cac32-6fc2-4490-80a1-509b082116b3)
 
-
-
-
-# PRESENTATIONS AND FEEDBACK
+**PRESENTATIONS AND FEEDBACK**
 * [[Mid presentation]]
 > * [[Feedback]]
 > * [[Solutions based on Feedback]]
