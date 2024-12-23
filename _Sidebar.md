@@ -73,4 +73,4 @@
 * [[Final presentation]]
 
 # MORE DOCUMENTATION
-*[[Miro]]
+[[Miro]]
