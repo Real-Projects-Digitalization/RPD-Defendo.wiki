@@ -1,5 +1,6 @@
 # Our team:
 
+![image](https://github.com/user-attachments/assets/e0deca60-6f73-4cdc-acca-549475c34ef1)
 
 
 
