@@ -56,6 +56,8 @@
 * [[Storytelling]]
 * [[TAM, SAM and SOM]]
 * [[Business Model Canvas]]
+* [[Revenue and cost analysis]]
+* [[Profit analysis]]
 * [[Prototyping]]
 * [[Sprint 1]]
 * [[Sprint 2]] 
